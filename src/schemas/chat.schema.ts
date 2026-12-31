@@ -16,6 +16,8 @@ export const chatCompletionSchema = z
       .min(1),
 
     temperature: z.number().min(0).max(2).optional(),
+
+    stream : z.boolean().optional(),
   })
   .strict();
 
